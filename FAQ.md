@@ -4,7 +4,7 @@ There are two different ways to download Jazztronauts. First, you can go to the 
 The other way to get the files is to go to GitHub and click the green button near the top right to download the source code as a .zip file.
  
 ## How do I install Jazztronauts?
-If you’re subscribed to [Jazztronauts via Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1452613192), the mod will install itself the next time you open Gmod. If you got it off GitHub, unzip the repo into GarrysMod’s installation via _steamapps/common/GarrysMod/garrysmod_.
+If you’re subscribed to [Jazztronauts via Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1452613192), the mod will install itself the next time you open Gmod. If you got it off GitHub, unzip the .zip you downloaded into GarrysMod’s installation via _steamapps/common/GarrysMod/garrysmod_.
  
 ## How do I start a game of Jazztronauts?
 Gmod’s user interface is a little unintuitive, to say the least, so don’t worry if you got stuck. The first step is to look at the bottom right of the screen, to the game mode selection widget. If you click it, it should look something like this:
@@ -29,7 +29,7 @@ Once that’s set up, select the jazz_bar map, and you’re all set!
 Gmod expects players to have locally saved copies of the assets used in maps. If they don’t, it shows broken textures and ERROR models. While some maps may have these errors due to niche assets we can’t account for, or just plain shabby design, the majority of these errors come from not having assets from Valve games. For best results, the assets provided with Half-Life 2, HL2: Episodes 1 & 2, Counterstrike Source (**not CSGO!**), and Team Fortress 2 should be **installed** on your computer or server while playing Jazztronauts. The game is technically playable if you don’t have any of those, it’s just going to look REAL ugly when you go to other maps.
  
 ## How does Jazztronauts save progress?
-Jazztronauts stores progression data on the computer of the person hosting a session, or the dedicated server being used. This means that if you play a session of Jazztronauts hosted by Friend A, and play another hosted by Friend B, you will not transfer any of your progress over, and instead be awarded money based on the progression of Friend B’s sessions. I**f you play Jazztronauts consistently with the same people, the same person should always host the game, so you can maintain your progress.** Dedicated servers do not need any special treatment – anyone who’s played on the server before will maintain their progress when they return (unless the server has been reset), and new players will be caught up to the current progression level.
+Jazztronauts stores progression data on the computer of the person hosting a session, or the dedicated server being used. This means that if you play a session of Jazztronauts hosted by Friend A, and play another hosted by Friend B, you will not transfer any of your progress over, and instead be awarded money based on the progression of Friend B’s sessions. **If you play Jazztronauts consistently with the same people, the same person should always host the game, so you can maintain your progress.** Dedicated servers do not need any special treatment – anyone who’s played on the server before will maintain their progress when they return (unless the server has been reset), and new players will be caught up to the current progression level.
 
 ## How do I reset progress?
 
