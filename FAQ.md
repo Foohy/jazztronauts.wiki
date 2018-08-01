@@ -4,7 +4,7 @@ There are two different ways to download Jazztronauts. First, you can go to the 
 The other way to get the files is to go to GitHub and click the green button near the top right to download the source code as a .zip file.
  
 ## How do I install Jazztronauts?
-If you’re subscribed to Jazztronauts via Steam Workshop, the mod will install itself the next time you open Gmod. If you got it off GitHub, unzip the repo into GarrysMod’s installation via steamapps/common/GarrysMod/garrysmod.
+If you’re subscribed to [Jazztronauts via Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1452613192), the mod will install itself the next time you open Gmod. If you got it off GitHub, unzip the repo into GarrysMod’s installation via _steamapps/common/GarrysMod/garrysmod_.
  
 ## How do I start a game of Jazztronauts?
 Gmod’s user interface is a little unintuitive, to say the least, so don’t worry if you got stuck. The first step is to look at the bottom right of the screen, to the game mode selection widget. If you click it, it should look something like this:
