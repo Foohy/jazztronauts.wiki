@@ -67,3 +67,7 @@ We are aware of these problems and will publish a comment on the workshop and tw
 
 If you have followed all above guidelines for installing and getting the game running, and you still cannot progress through the intro, open the console and enter: changelevel jazz_bar
 This should allow you to progress directly to the bar and obtain your prop snatcher. 
+
+## The map selector and trolley summon is broken?
+
+A potential solution found for this is to replay the intro via entering the following into the console: changelevel jazz_intro
