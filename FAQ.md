@@ -11,7 +11,7 @@ Gmod’s user interface is a little unintuitive, to say the least, so don’t wo
  
 ![2](https://i.imgur.com/6KwEHM6.png)
  
-Click the Jazztronauts mode. Then, go back up to Start New Game in the top left, and click it. You’ll see a big window with map types listed – Jazztronauts should be there. If it isn’t, make sure you’re subscribed to all three content packs on the Workshop, or have installed the game correctly. When you click it, it should look like this:
+**Click the Jazztronauts mode. **Then, go back up to Start New Game in the top left, and click it. You’ll see a big window with map types listed – Jazztronauts should be there. If it isn’t, make sure you’re subscribed to all three content packs on the Workshop, or have installed the game correctly. When you click it, it should look like this:
 
 ![3](https://i.imgur.com/vOFSo3p.png)
  
@@ -26,7 +26,7 @@ For everyone else, this is where you define the player cap of your session, and 
 Once that’s set up, select the jazz_bar map, and you’re all set!
  
 ## I see a bunch of models that say ERROR and everything’s covered in horrible pink and black checkerboard, help!
-Gmod expects players to have locally saved copies of the assets used in maps. If they don’t, it shows broken textures and ERROR models. While some maps may have these errors due to niche assets we can’t account for, or just plain shabby design, the majority of these errors come from not having assets from Valve games. For best results, the assets provided with Half-Life 2, HL2: Episodes 1 & 2, Counterstrike Source (not CSGO!), and Team Fortress 2 should be installed on your computer or server while playing Jazztronauts. The game is technically playable if you don’t have any of those, it’s just going to look REAL ugly when you go to other maps.
+Gmod expects players to have locally saved copies of the assets used in maps. If they don’t, it shows broken textures and ERROR models. While some maps may have these errors due to niche assets we can’t account for, or just plain shabby design, the majority of these errors come from not having assets from Valve games. For best results, the assets provided with Half-Life 2, HL2: Episodes 1 & 2, Counterstrike Source (**not CSGO!**), and Team Fortress 2 should be **installed** on your computer or server while playing Jazztronauts. The game is technically playable if you don’t have any of those, it’s just going to look REAL ugly when you go to other maps.
  
 ## How does Jazztronauts save progress?
 Jazztronauts stores progression data on the computer of the person hosting a session, or the dedicated server being used. This means that if you play a session of Jazztronauts hosted by Friend A, and play another hosted by Friend B, you will not transfer any of your progress over, and instead be awarded money based on the progression of Friend B’s sessions. [b]If you play Jazztronauts consistently with the same people, the same person should always host the game, so you can maintain your progress.[/b] Dedicated servers do not need any special treatment – anyone who’s played on the server before will maintain their progress when they return (unless the server has been reset), and new players will be caught up to the current progression level.
@@ -41,6 +41,24 @@ Are you trying to play a single player game? Game modes in Gmod tend to throw a 
 ![1](https://i.imgur.com/wkHQWNB.png)
  
 If you’re playing single player, your options should look like this!
- 
+
 ## How do I support the developers?
 You can follow us on Twitter at [@JazzSourceMod](https://twitter.com/JazzSourceMod) if you aren’t already. If any member of the team goes on to do similar projects, we’ll use the account to advertise them. You can also tell your friends about us, or stream the game! We’ve gotten the audience we have almost entirely through word-of-mouth and streams. Lastly, we’ve set up a Ko-fi at www.ko-fi.com/jazzsourcemod as a digital tip jar if you want to express your generosity that way. To be completely up front, any donations we get through it will not make further development more likely – we’d just be bewildered at your generosity and appreciate it a lot.
+
+**Updated based on common problems so far:**
+
+## I skipped the intro somehow and now I can't progress, how do I go back?
+
+Open the console with ` and enter: changelevel jazz_intro
+
+## The Jazztronauts maps aren't showing up when I go to start a new game?
+
+You'll need to double check that you changed the mode from Sandbox to Jazztronauts in the bottom right hand corner of the UI when starting a new game. 
+
+## The prop snatcher isn't working?
+
+We're still looking into this problem, but the most likely culprit is a conflict with another addon - particularly if you have any weapon addons installed. Uninstalling them one at a time and testing is at this juncture the most effective option to fix this. If you find out which addon was causing the conflict in your case, please contact us either @JazzSourceMod on twitter, on the workshop page for Jazztronauts, or at jazzsourcemod@gmail.com so we can aggregate a list of known conflicts and post it here. 
+
+## There's errors in cutscenes and floating cats?
+
+We are aware of these problems and will publish a comment on the workshop and tweet out when they are resolved, sorry for the inconvenience! We hope you can enjoy the dialogue anyway in the interim. 
