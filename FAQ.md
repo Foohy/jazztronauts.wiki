@@ -30,6 +30,10 @@ Gmod expects players to have locally saved copies of the assets used in maps. If
  
 ## How does Jazztronauts save progress?
 Jazztronauts stores progression data on the computer of the person hosting a session, or the dedicated server being used. This means that if you play a session of Jazztronauts hosted by Friend A, and play another hosted by Friend B, you will not transfer any of your progress over, and instead be awarded money based on the progression of Friend B’s sessions. [b]If you play Jazztronauts consistently with the same people, the same person should always host the game, so you can maintain your progress.[/b] Dedicated servers do not need any special treatment – anyone who’s played on the server before will maintain their progress when they return (unless the server has been reset), and new players will be caught up to the current progression level.
+
+## How do I reset progress?
+
+Enter `jazz_reset_progress` into the console.
  
 ## I keep getting script errors, and things don’t seem to be working right. What gives?
 Are you trying to play a single player game? Game modes in Gmod tend to throw a fit when you try doing it the intuitive way. As mentioned earlier, the “Single Player” option in the top right of the Start New Game menu does not actually work. The scripting in Jazztronauts only works when a player limit of 2 or more has been selected. If, however, you disable peer-to-peer and enable the Local Server option, you will stay offline and be able to play the game single player.
