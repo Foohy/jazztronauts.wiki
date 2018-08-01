@@ -19,7 +19,7 @@ Next, go over to the top right and click the button that says Single Player.
  
 ![4](https://i.imgur.com/eFPxwI6.png)
  
-Do NOT keep it on 'single player' even if you want to play a solo game! Change it to two players, disable peer to peer, and enable local server. Read below for why that’s necessary.
+**Do NOT keep it on 'single player' even if you want to play a solo game!** Change it to two players, disable peer to peer, and enable local server. Read below for why that’s necessary.
  
 For everyone else, this is where you define the player cap of your session, and can enable friends only mode. We believe the best experience with the game is with 3 to 6 players, and that it will likely function Okay at up to 16 players, but any more than that and you’re putting your fate in your own hands.
  
