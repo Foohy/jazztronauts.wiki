@@ -85,5 +85,6 @@ This should allow you to progress directly to the bar and obtain your prop snatc
 
 This should have been fixed as of new updates to the game! Please ensure your copy of the game is up to date via exiting and then restarting the gmod client. 
 
-Edit: Some people are still having some trouble, however it appears that in a few cases the zone for activating the map selector has moved. Try moving to the left of it and pressing 'E'. 
+Edit: Some people are still having some trouble, however it appears that in a few cases the zone for activating the map selector has moved. Try moving to the left of it and pressing 'E'. I have added an image with the reliable activation mode below. 
 
+![An image of the map selector console from the left hand side. Pressing E while looking at the body of the console has a much higher chance of successfully activating it at this time. ](https://i.imgur.com/ag73BSw.jpg)
