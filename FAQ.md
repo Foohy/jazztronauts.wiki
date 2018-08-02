@@ -61,7 +61,20 @@ We're still looking into this problem, but the most likely culprit is a conflict
 
 ## There's errors in cutscenes and floating cats?
 
-We are aware of these problems and will publish a comment on the workshop and tweet out when they are resolved, sorry for the inconvenience! We hope you can enjoy the dialogue anyway in the interim. 
+This has been fixed as of new updates to the game. If you would like to rewatch an event that was previously broken, use the following formatting:
+
+jazz_debug_runscript <scriptfile>.<begin>
+
+Here's an example for a Singer event: jazz_debug_runscript npc_cat_sing.event0.begin
+Enter a number between 0-5 to watch the corresponding event!
+
+The event id flags for each cat are:
+
+npc_cat_sing
+npc_cat_bar
+npc_cat_cello
+npc_cat_piano
+
 
 ## I can't progress through the intro?
 
@@ -70,4 +83,5 @@ This should allow you to progress directly to the bar and obtain your prop snatc
 
 ## The map selector and trolley summon is broken?
 
-A potential solution found for this is to replay the intro via entering the following into the console: changelevel jazz_intro
+This should have been fixed as of new updates to the game! Please ensure your copy of the game is up to date via exiting and then restarting the gmod client. 
+
