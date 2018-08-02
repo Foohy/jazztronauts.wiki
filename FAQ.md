@@ -19,9 +19,9 @@ Next, go over to the top right and click the button that says Single Player.
  
 ![4](https://i.imgur.com/eFPxwI6.png)
  
-**Do NOT keep it on 'single player' even if you want to play a solo game!** Change it to two players, disable peer to peer, and enable local server. Read below for why that’s necessary.
+**Do NOT keep it on 'single player' even if you want to play a solo game!** For solo play, change it to two players, disable peer to peer, and enable local server. Read below for why that’s necessary.
  
-For everyone else, this is where you define the player cap of your session, and can enable friends only mode. We believe the best experience with the game is with 3 to 6 players, and that it will likely function Okay at up to 16 players, but any more than that and you’re putting your fate in your own hands.
+For everyone else, this is where you define the player cap of your session, and can enable friends only mode. We believe the best experience with the game is with 3 to 6 players, and that it will likely function Okay at up to 16 players, but any more than that and you’re putting your fate in your own hands. **To play the game with friends, you must enable peer-to-peer mode**, and if you want to limit players to people on your friends list, tick the supplementary peer-to-peer: friends only box!
  
 Once that’s set up, select the jazz_bar map, and you’re all set!
  
@@ -84,4 +84,6 @@ This should allow you to progress directly to the bar and obtain your prop snatc
 ## The map selector and trolley summon is broken?
 
 This should have been fixed as of new updates to the game! Please ensure your copy of the game is up to date via exiting and then restarting the gmod client. 
+
+Edit: Some people are still having some trouble, however it appears that in a few cases the zone for activating the map selector has moved. Try moving to the left of it and pressing 'E'. 
 
