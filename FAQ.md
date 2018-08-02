@@ -88,3 +88,7 @@ This should have been fixed as of new updates to the game! Please ensure your co
 Edit: Some people are still having some trouble, however it appears that in a few cases the zone for activating the map selector has moved. Try moving to the left of it and pressing 'E'. I have added an image with the reliable activation mode below. 
 
 ![An image of the map selector console from the left hand side. Pressing E while looking at the body of the console has a much higher chance of successfully activating it at this time. ](https://i.imgur.com/ag73BSw.jpg)
+
+## Are there official servers? I found someone claiming to run one.
+
+No, there are not any official Jazztronauts servers, and none are planned at this time. The Jazz team in no way endorses or is affiliated with people claiming to run "Official" servers and advise avoiding any advertised as such.
