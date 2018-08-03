@@ -33,7 +33,7 @@ Jazztronauts stores progression data on the computer of the person hosting a ses
 
 ## How do I reset progress?
 
-Enter `jazz_reset_progress` into the console.
+Enter 'jazz_reset_progress yep, dump it' into the console.
  
 ## I keep getting script errors, and things don’t seem to be working right. What gives?
 Are you trying to play a solo game? The “Single Player” option in the top right of the Start New Game menu does not actually work. The scripting in Jazztronauts only works when a player limit of 2 or more has been selected. If, however, you disable peer-to-peer and enable the Local Server option, you will stay offline and be able to play the game on your own.
