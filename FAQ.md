@@ -92,3 +92,10 @@ Edit: Some people are still having some trouble, however it appears that in a fe
 ## Are there official servers? I found someone claiming to run one.
 
 No, there are not any official Jazztronauts servers, and none are planned at this time. The Jazz team in no way endorses or is affiliated with people claiming to run "Official" servers and advise avoiding any advertised as such.
+
+## Are there any conflicting addons?
+
+Thanks to the help of some kind people on the workshop, there are two addons that were confirmed to conflict with the Map Selector. 
+
+Advanced Cloak SWEP: https://steamcommunity.com/sharedfiles/filedetails/?id=1413791036&
+The Aperture: https://steamcommunity.com/workshop/filedetails/discussion/1452613192/1741090666218393608/
