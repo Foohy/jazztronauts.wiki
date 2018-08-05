@@ -51,13 +51,22 @@ You can follow us on Twitter at [@JazzSourceMod](https://twitter.com/JazzSourceM
 
 Open the console with ` and enter: changelevel jazz_intro
 
+## I can't find a mission item? Is there a way to skip through to a different mission?
+
+We are now aware that some missions are a little too restrictive. We plan on fixing this at some point in the future, but we highly advise using the following workaround if you are starting to become frustrated: using the following console command: jazz_missions_add 
+
+Example: jazz_missions_add 5 
+This would add five steps of progress to whatever missions you have at the time. So if you're collecting paintcans, dolls, melons and chairs, you would gain five of each. You can use this method to rapidly progress through the story content.
+
 ## The Jazztronauts maps aren't showing up when I go to start a new game?
 
-You'll need to double check that you changed the mode from Sandbox to Jazztronauts in the bottom right hand corner of the UI when starting a new game. 
+You'll need to double check that you changed the mode from Sandbox to Jazztronauts in the bottom right hand corner of the UI when starting a new game. Either that or the workshop corrupted your download, or you aren't subscribed to both the other required content packs on the workshop.
 
 ## The prop snatcher isn't working?
 
 We're still looking into this problem, but the most likely culprit is a conflict with another addon - particularly if you have any weapon addons installed. Uninstalling them one at a time and testing is at this juncture the most effective option to fix this. If you find out which addon was causing the conflict in your case, please contact us either @JazzSourceMod on twitter, on the workshop page for Jazztronauts, or at jazzsourcemod@gmail.com so we can aggregate a list of known conflicts and post it here. 
+
+Edit: Should be fixed!
 
 ## There's errors in cutscenes and floating cats?
 
@@ -85,17 +94,45 @@ This should allow you to progress directly to the bar and obtain your prop snatc
 
 This should have been fixed as of new updates to the game! Please ensure your copy of the game is up to date via exiting and then restarting the gmod client. 
 
-Edit: Some people are still having some trouble, however it appears that in a few cases the zone for activating the map selector has moved. Try moving to the left of it and pressing 'E'. I have added an image with the reliable activation mode below. 
-
-![An image of the map selector console from the left hand side. Pressing E while looking at the body of the console has a much higher chance of successfully activating it at this time. ](https://i.imgur.com/ag73BSw.jpg)
+Edit: The previous issue should be fixed. The hitbox is now the entire tv! If yours is not working, please check the list of confirmed conflicted addons, and consider disabling others. 
 
 ## Are there official servers? I found someone claiming to run one.
 
-No, there are not any official Jazztronauts servers, and none are planned at this time. The Jazz team in no way endorses or is affiliated with people claiming to run "Official" servers and advise avoiding any advertised as such.
+[b]No, there are not any official Jazztronauts servers, and none are planned at this time.[/b] The Jazz team in no way endorses or is affiliated with people claiming to run "Official" servers and advise avoiding any advertised as such.
+
+## I tried to join a server but it says my bsp is different?
+
+The server you are trying to join likely needs to upgrade their copy of the game to the newest version, or you do. Uninstall the game and reinstall, and if that doesn't work, delete your addon folder to force a clean installation. 
+
+## The Jazztronauts loading screen is showing up when I try to play something else in Sandbox mode?
+
+Enter the following into your console to resolve this issue: sv_loadingurl ""
+
+## I'm in NG+ and I'm having trouble with endgame content aver visiting a different story map?
+
+Try going to a normal map via the map selector and returning to the bar. If that doesn't work, try the normal steps for uninstalling and reinstalling the game. If that also doesn't work, you can manually send yourself to the next step in the event by entering the following into the console: changelevel jazz_outro2 
+
+## The game crashed and froze during NG+ content and I lost all my progress! Can I get it back?
+
+This one is unfortunate and we're not sure why it happens yet. You can't restore your progress as it was, but you can just zoom back to where you were using the following console command: jazz_missions_add 
+
+Example: jazz_missions_add 5 
+This would add five steps of progress to whatever missions you have at the time. So if you're collecting paintcans, dolls, melons and chairs, you would gain five of each. You can use this method to rapidly progress through the story content. 
+ 
 
 ## Are there any conflicting addons?
 
-Thanks to the help of some kind people on the workshop, there are two addons that were confirmed to conflict with the Map Selector. 
+Thanks to the help of some kind people on the workshop, here are addons that were confirmed to conflict with the game:
 
-Advanced Cloak SWEP: https://steamcommunity.com/sharedfiles/filedetails/?id=1413791036&
-The Aperture: https://steamcommunity.com/workshop/filedetails/discussion/1452613192/1741090666218393608/
+Advanced Cloak - Causes issues with the bar's map selector TV
+The Aperture - Causes issues with the bar's map selector TV
+Atmos - Causes script errors
+Improved Stealth Mod - Causes script errors
+SOMA Nextbots 
+Back to Deathpoint 
+Link's Player Resizer Revived 
+Ragdoll Resizer - (May or may not actually be incompatible, use at own risk)
+Permapoly Weld and Prop Shrinker 
+</DLib> - was spamming errors
+HL2 Revamped and New Weapons - Causes script errors
+Advanced Nanosuit - Causes stolen props to just disappear instead of being taken by Kleiners and breaks the Run weapon
