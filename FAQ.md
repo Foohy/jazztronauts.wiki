@@ -124,15 +124,15 @@ This would add five steps of progress to whatever missions you have at the time.
 
 Thanks to the help of some kind people on the workshop, here are addons that were confirmed to conflict with the game:
 
-Advanced Cloak - Causes issues with the bar's map selector TV
-The Aperture - Causes issues with the bar's map selector TV
-Atmos - Causes script errors
-Improved Stealth Mod - Causes script errors
-SOMA Nextbots 
-Back to Deathpoint 
-Link's Player Resizer Revived 
-Ragdoll Resizer - (May or may not actually be incompatible, use at own risk)
-Permapoly Weld and Prop Shrinker 
-</DLib> - was spamming errors
-HL2 Revamped and New Weapons - Causes script errors
-Advanced Nanosuit - Causes stolen props to just disappear instead of being taken by Kleiners and breaks the Run weapon
+* Advanced Cloak - Causes issues with the bar's map selector TV
+* The Aperture - Causes issues with the bar's map selector TV
+* Atmos - Causes script errors
+* Improved Stealth Mod - Causes script errors
+* SOMA Nextbots 
+* Back to Deathpoint 
+* Link's Player Resizer Revived 
+* Ragdoll Resizer - (May or may not actually be incompatible, use at own risk)
+* Permapoly Weld and Prop Shrinker 
+* </DLib> - was spamming errors
+* HL2 Revamped and New Weapons - Causes script errors
+* Advanced Nanosuit - Causes stolen props to just disappear instead of being taken by Kleiners and breaks the Run weapon
