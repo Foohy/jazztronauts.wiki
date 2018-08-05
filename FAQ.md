@@ -133,6 +133,6 @@ Thanks to the help of some kind people on the workshop, here are addons that wer
 * Link's Player Resizer Revived 
 * Ragdoll Resizer - (May or may not actually be incompatible, use at own risk)
 * Permapoly Weld and Prop Shrinker 
-* </DLib> - was spamming errors
+* < /DLib > - (Spaces added between <> to avoid breaking formatting) was spamming errors
 * HL2 Revamped and New Weapons - Causes script errors
 * Advanced Nanosuit - Causes stolen props to just disappear instead of being taken by Kleiners and breaks the Run weapon
