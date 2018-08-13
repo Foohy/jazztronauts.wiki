@@ -107,6 +107,7 @@ The server you are trying to join likely needs to upgrade their copy of the game
 ## The Jazztronauts loading screen is showing up when I try to play something else in Sandbox mode?
 
 Enter the following into your console to resolve this issue: sv_loadingurl ""
+The loading screen is only changed if it isn't already set. 
 
 ## I'm in NG+ and I'm having trouble with endgame content aver visiting a different story map?
 
